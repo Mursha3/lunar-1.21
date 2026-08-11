@@ -1,0 +1,8 @@
+// ============================================================
+// payload_resource.rc — packs payload.dll into loader.exe's .rsrc
+// rc.exe reads payload.dll at compile time; final loader binary
+// embeds the DLL bytes and never drops them to disk at runtime.
+// ============================================================
+#include <winresrc.h>
+
+101 RCDATA "payload.dll"
