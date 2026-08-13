@@ -1,0 +1,8 @@
+C:/Users/marce/ChronosProject/build/CMakeFiles/edit_cache.dir
+C:/Users/marce/ChronosProject/build/CMakeFiles/rebuild_cache.dir
+C:/Users/marce/ChronosProject/build/launcher/CMakeFiles/PerfMonitor.dir
+C:/Users/marce/ChronosProject/build/launcher/CMakeFiles/edit_cache.dir
+C:/Users/marce/ChronosProject/build/launcher/CMakeFiles/rebuild_cache.dir
+C:/Users/marce/ChronosProject/build/internal/CMakeFiles/chronos_module.dir
+C:/Users/marce/ChronosProject/build/internal/CMakeFiles/edit_cache.dir
+C:/Users/marce/ChronosProject/build/internal/CMakeFiles/rebuild_cache.dir

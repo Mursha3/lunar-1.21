@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/marce/ChronosProject/build/cmake_install.cmake",
+		"C:/Users/marce/ChronosProject/build/launcher/cmake_install.cmake",
+		"C:/Users/marce/ChronosProject/build/internal/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
